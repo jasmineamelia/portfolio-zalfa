@@ -20,13 +20,13 @@ export default function Organization() {
   useState(null);
   const certificates = [
     {
-      image: certiport,
-      link: certiport,
+      image: sertif(certiport),
+      link: sertif(certiport),
       title: "Certiport IT Specialist – Software Engineering (Score: 963)",
-      issuer: "Certiport",
+      issuer: "Certiport",     
       year: "2026",
       desc: "International certification validating software engineering competencies, including programming, software development, testing, and problem-solving."
-    },
+    },  
 
     {
       image: backend,

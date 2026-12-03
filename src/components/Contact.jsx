@@ -92,14 +92,14 @@ export default function Contact() {
               GitHub
             </a>
 
-            <a
-              href="https://www.linkedin.com/in/zalfa-amelia-2bb405401/"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <FaLinkedin />
-              LinkedIn
-            </a>
+<a
+  href="https://www.linkedin.com/in/zalfa-jasmine-amelia-2bb405401"
+  target="_blank"
+  rel="noopener noreferrer"
+>
+  <FaLinkedin />
+  LinkedIn
+</a>
 
             <a href="mailto:zalfajasmineamelia@gmail.com">
               <FaEnvelope />
