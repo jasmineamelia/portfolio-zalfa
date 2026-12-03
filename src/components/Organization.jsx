@@ -3,7 +3,7 @@ import "../styles/organization.css";
 
 import backend from "../assets/backend.png";
 import internship from "../assets/internship.png";
-import certiport from "../assets/certiport.png";
+import certiport from "../assets/sertif(certiport)";
 import ukbi from "../assets/ukbi.png";
 import cikom from "../assets/cikom.png";
 import intermadiate from "../assets/intermadiate.png";
