@@ -3,7 +3,7 @@ import "../styles/organization.css";
 
 import backend from "../assets/backend.png";
 import internship from "../assets/internship.png";
-import certiport from "../assets/certiport.png";
+import certiport from "../assets/sertif(certiport).png";
 import ukbi from "../assets/ukbi.png";
 import cikom from "../assets/cikom.png";
 import intermadiate from "../assets/intermadiate.png";
@@ -19,14 +19,15 @@ export default function Organization() {
   const [selectedCertificate, setSelectedCertificate] =
   useState(null);
   const certificates = [
-    {
-      image: sertif(certiport),
-      link: sertif(certiport),
-      title: "Certiport IT Specialist – Software Engineering (Score: 963)",
-      issuer: "Certiport",     
-      year: "2026",
-      desc: "International certification validating software engineering competencies, including programming, software development, testing, and problem-solving."
-    },  
+    
+      {
+  image: certiport,
+  link: certiport,
+  title: "Certiport IT Specialist – Software Engineering (Score: 963)",
+  issuer: "Certiport",
+  year: "2026",
+  desc: "International certification validating software engineering competencies, including programming, software development, testing, and problem-solving."
+},
 
     {
       image: backend,
